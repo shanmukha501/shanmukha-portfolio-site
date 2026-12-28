@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Welcome | Shanmukha Surya Kumari</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background:
+                radial-gradient(circle at 20% 20%, #263d70, transparent 35%),
+                radial-gradient(circle at 80% 80%, #39235e, transparent 35%),
+                #080b18;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .welcome-box {
+            max-width: 850px;
+            padding: 50px 25px;
+            animation: appear 1.2s ease;
+        }
+
+        .small-heading {
+            color: #a78bfa;
+            letter-spacing: 5px;
+            font-size: 13px;
+            font-weight: bold;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            font-size: 65px;
+            line-height: 1.3;
+            margin-bottom: 20px;
+        }
+
+        h1 span {
+            display: block;
+            background: linear-gradient(90deg, #a78bfa, #60a5fa);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+
+        h2 {
+            color: #d1d5e8;
+            font-size: 23px;
+            margin-bottom: 18px;
+        }
+
+        .description {
+            color: #aab1c8;
+            font-size: 16px;
+            line-height: 1.8;
+            margin-bottom: 38px;
+        }
+
+        .enter-button {
+            display: inline-block;
+            padding: 16px 35px;
+            background: linear-gradient(100deg, #7651d4, #437de5);
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 8px;
+            transition: 0.3s;
+            box-shadow: 0 5px 30px #7651d455;
+        }
+
+        .enter-button:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 40px #7651d477;
+        }
+
+        .footer-text {
+            margin-top: 55px;
+            color: #737f9e;
+            font-size: 11px;
+            letter-spacing: 3px;
+        }
+
+        @keyframes appear {
+
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+
+        }
+
+        @media (max-width: 600px) {
+
+            h1 {
+                font-size: 40px;
+            }
+
+            h2 {
+                font-size: 18px;
+            }
+
+            .footer-text {
+                font-size: 9px;
+                letter-spacing: 1px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="welcome-box">
+
+        <p class="small-heading">
+            PERSONAL PORTFOLIO
+        </p>
+
+        <h1>
+            Welcome to
+            <span>My Portfolio</span>
+        </h1>
+
+        <h2>
+            I'm Shanmukha Surya Kumari
+        </h2>
+
+        <p class="description">
+            Final-Year B.Tech Computer Science and Engineering
+            (AI & ML) Student
+            <br><br>
+            Python Developer | Machine Learning | Web Development
+        </p>
+
+        <a href="portfolio.html" class="enter-button">
+            ENTER MY PORTFOLIO →
+        </a>
+
+        <p class="footer-text">
+            EXPLORE MY SKILLS • PROJECTS • EXPERIENCE
+        </p>
+
+    </div>
+
+</body>
+
+</html>
